@@ -1,6 +1,6 @@
 file
 🚀 LangSmith Learning Journey
-A hands-on repository exploring LangSmith — the observability and evaluation platform for LLM applications. This repo contains practical implementations of LangChain, LangGraph, and LangSmith integrations that I built while learning from the LangSmith Crash Course by CampusX (Nitish Singh).
+A hands-on repository exploring LangSmith — the observability and evaluation platform for LLM applications. This repo contains practical implementations of LangChain, LangGraph, and LangSmith
 
 📚 What's Inside
 This repository demonstrates the evolution from simple LLM calls to complex, observable AI workflows:
